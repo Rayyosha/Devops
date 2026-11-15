@@ -1,0 +1,4 @@
+root        1034       1  0 08:49 ?        00:00:00 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data    1036    1034  0 08:49 ?        00:00:00 nginx: worker process
+root        9197    9171  0 09:16 ?        00:00:00 nginx: master process nginx -g daemon off;
+uuidd       9277    9197  0 09:16 ?        00:00:00 nginx: worker process
