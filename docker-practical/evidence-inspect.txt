@@ -1,7 +1,7 @@
 [
     {
-        "Id": "af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a",
-        "Created": "2026-11-15T09:16:37.305371124Z",
+        "Id": "dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559",
+        "Created": "2026-11-15T10:42:27.08973361Z",
         "Path": "/docker-entrypoint.sh",
         "Args": [
             "nginx",
@@ -15,17 +15,17 @@
             "Restarting": false,
             "OOMKilled": false,
             "Dead": false,
-            "Pid": 9197,
+            "Pid": 120349,
             "ExitCode": 0,
             "Error": "",
-            "StartedAt": "2026-11-15T09:16:37.637554709Z",
+            "StartedAt": "2026-11-15T10:42:27.703857057Z",
             "FinishedAt": "0001-01-01T00:00:00Z"
         },
         "Image": "sha256:165ddde8751e75a1c907d24ef10d9f6deb08b57e0fe56caf67512486aff76d82",
-        "ResolvConfPath": "/var/lib/docker/containers/af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a/resolv.conf",
-        "HostnamePath": "/var/lib/docker/containers/af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a/hostname",
-        "HostsPath": "/var/lib/docker/containers/af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a/hosts",
-        "LogPath": "/var/lib/docker/containers/af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a/af25d1f175cf689d24ecb3376e2aa271eb6500ab8bbd235ba1ca72272ec2777a-json.log",
+        "ResolvConfPath": "/var/lib/docker/containers/dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559/hostname",
+        "HostsPath": "/var/lib/docker/containers/dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559/hosts",
+        "LogPath": "/var/lib/docker/containers/dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559/dd397ed4fc30a0bfb9d416c15c5b00314a9e9d924c3e05949d9636ec12895559-json.log",
         "Name": "/web",
         "RestartCount": 0,
         "Driver": "overlayfs",
@@ -143,7 +143,7 @@
         },
         "Mounts": [],
         "Config": {
-            "Hostname": "af25d1f175cf",
+            "Hostname": "dd397ed4fc30",
             "Domainname": "",
             "User": "",
             "AttachStdin": false,
@@ -181,8 +181,8 @@
             "StopSignal": "SIGQUIT"
         },
         "NetworkSettings": {
-            "SandboxID": "2e211f2133a7181935de8255ccea4766a7aa31a64c96d7c9a3846b8c092191d1",
-            "SandboxKey": "/var/run/docker/netns/2e211f2133a7",
+            "SandboxID": "68a5a9aec3102bc6dba7acb83a6cbf81d62df289843008766fbd2113890469fc",
+            "SandboxKey": "/var/run/docker/netns/68a5a9aec310",
             "Ports": {
                 "80/tcp": [
                     {
@@ -203,10 +203,10 @@
                     "DriverOpts": null,
                     "GwPriority": 0,
                     "NetworkID": "33aefc3a6e3b7f22a46723bbc57535466e29b3ed6835bf880ad5e702753e2027",
-                    "EndpointID": "1fb992426f5f4e397734ca65474a28d549f8f11883e13e114b349db1b0d3ef7a",
+                    "EndpointID": "1aebbf814e2e558347cdaa99452dd1f23818e66066c165482c5de720e7fc1a8c",
                     "Gateway": "172.17.0.1",
                     "IPAddress": "172.17.0.2",
-                    "MacAddress": "86:45:63:19:65:25",
+                    "MacAddress": "6e:20:48:83:67:5d",
                     "IPPrefixLen": 16,
                     "IPv6Gateway": "",
                     "GlobalIPv6Address": "",
